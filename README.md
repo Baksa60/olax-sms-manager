@@ -16,7 +16,7 @@
 2. Запустите `Olax SMS Manager.exe`.
 3. Нажмите «🔄 Обновить» → удалите проблемные SMS.
 
-> Полная инструкция — в файле [`readme.txt`](readme.txt) в архиве.
+> Полная инструкция — в файле [`USAGE.txt`](USAGE.txt).
 
 ## Сборка
 Собрано через PyInstaller. Исходный код: [`sms_manager.py`](sms_manager.py)
